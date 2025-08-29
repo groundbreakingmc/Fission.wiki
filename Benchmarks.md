@@ -1,4 +1,4 @@
-> # Performance Benchmarks
+# Performance Benchmarks
 
 ## File Reading (100KB)
 | Method | Time | Relative | Use Case |
